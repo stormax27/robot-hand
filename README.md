@@ -2,6 +2,8 @@
 
 Blog de suivi des séances de travail, écrit en Markdown et publié avec GitHub Pages (Jekyll). Le site est généré automatiquement à chaque `push` sur la branche `main`.
 
+👉 **Tu découvres le projet ?** Lis [`COMMENT_CA_MARCHE.md`](COMMENT_CA_MARCHE.md) : il explique en détail comment tout fonctionne et reste disponible même si tu effaces la conversation avec l'assistant.
+
 ## Écrire un nouveau rapport
 
 1. Copier `_templates/modele-seance.md` vers `_posts/AAAA-MM-DD-seance-NN-titre.md`

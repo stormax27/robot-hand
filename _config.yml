@@ -3,4 +3,5 @@ description: Suivi des séances de travail du projet de main robotique.
 markdown: kramdown
 exclude:
   - README.md
+  - COMMENT_CA_MARCHE.md
   - _templates
