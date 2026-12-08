@@ -28,7 +28,11 @@ Le site est mis à jour en une minute environ. Pour prévisualiser sans publier,
 
 ## Publication
 
-Dans le dépôt GitHub : **Settings → Pages → Source : Deploy from a branch → main / root → Save**.
+Le site est publié à l'adresse **https://stormax27.github.io/robot-hand/**.
+
+La publication est automatisée par `.github/workflows/deploy-pages.yml` : à chaque `push` sur `main`, GitHub Actions construit le site et le déploie via GitHub Pages. Aucune manipulation manuelle n'est nécessaire.
+
+Les gabarits HTML du site se trouvent dans `_layouts/` (aucun thème externe à installer).
 
 ## Notes
 

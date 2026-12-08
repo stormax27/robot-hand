@@ -17,7 +17,7 @@ Démarrer le suivi du projet : avoir un endroit simple où écrire un compte-ren
 
 ## ✅ Résultats
 
-- Le dépôt local est prêt ; une fois le dépôt GitHub créé et Pages activé, le site sera en ligne et se mettra à jour automatiquement.
+- Le site est en ligne et se met à jour automatiquement à chaque `push` sur la branche `main`.
 - Il suffit désormais de copier le gabarit et d'écrire pour publier un nouveau rapport.
 
 ## ⚠️ Problèmes rencontrés
