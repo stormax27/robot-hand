@@ -1,0 +1,35 @@
+# Journal de la main robot
+
+Blog de suivi des séances de travail, écrit en Markdown et publié avec GitHub Pages (Jekyll). Le site est généré automatiquement à chaque `push` sur la branche `main`.
+
+## Écrire un nouveau rapport
+
+1. Copier `_templates/modele-seance.md` vers `_posts/AAAA-MM-DD-seance-NN-titre.md`
+   (ex. `2026-12-09-seance-2-materiel.md`).
+2. Remplacer le titre, la date et remplir les sections.
+3. Déposer les photos dans `images/AAAA-MM-DD/` et les référencer dans l'article :
+   `![Légende](/images/2026-12-08/photo.jpg)`.
+4. Enregistrer et publier :
+
+```bash
+git add .
+git commit -m "Compte-rendu séance 2"
+git push
+```
+
+Le site est mis à jour en une minute environ. Pour prévisualiser sans publier, l'aperçu Markdown de VS Code suffit.
+
+## Structure
+
+- `_posts/` : les articles, un fichier par séance.
+- `_templates/` : le modèle à copier pour chaque nouveau rapport.
+- `images/` : les photos et schémas, classés par date.
+- `_config.yml` : titre et thème du site.
+
+## Publication
+
+Dans le dépôt GitHub : **Settings → Pages → Source : Deploy from a branch → main / root → Save**.
+
+## Notes
+
+Les fichiers de robotique (`hardware/`, `firmware/`) et le fichier `index_finger.lyl` seront ajoutés plus tard, quand la partie robotique démarrera.

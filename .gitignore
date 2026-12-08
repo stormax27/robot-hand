@@ -1,0 +1,11 @@
+# Fichiers générés par Jekyll
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.bundle/
+vendor/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
