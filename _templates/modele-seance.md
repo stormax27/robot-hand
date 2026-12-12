@@ -28,4 +28,4 @@ tags: [journal, robotique]
 ## 📎 Fichiers et photos
 
 > Liens vers les fichiers `.lyl`, `.stl`, le code, et les photos dans `images/AAAA-MM-JJ/`.
-> Exemple : `![Légende](/images/2026-12-08/photo.jpg)`
+> Exemple : `![Légende]({{ site.baseurl }}/images/2026-12-08/photo.jpg)`

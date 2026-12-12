@@ -90,7 +90,7 @@ index.md ──(layout: home)──▶ _layouts/home.html │
 _posts/*.md ──(layout: post)──▶ _layouts/post.html
 
 _posts/*.md ──(listés automatiquement)──▶ _layouts/home.html
-images/*.jpg ──(lien /images/...)──▶ articles
+images/*.jpg ──(lien {{ site.baseurl }}/images/...)──▶ articles
 _templates/ ──(copié à la main)──▶ _posts/
 deploy-pages.yml ──(lit tout ça)──▶ site en ligne
 ```
@@ -116,8 +116,11 @@ Pour écrire la séance suivante :
 2. Copie `_templates/modele-seance.md` vers `_posts/AAAA-MM-DD-seance-NN-titre.md`.
 3. Remplis le front matter et les sections. `Ctrl+Shift+V` donne un aperçu Markdown.
 4. Dépose tes photos dans `images/AAAA-MM-DD/` et écris dans l'article :
-   `![Ma photo](/images/AAAA-MM-DD/photo.jpg)`
-   (le `/` au début est important : il part de la racine du site).
+   `![Ma photo]({{ site.baseurl }}/images/AAAA-MM-DD/photo.jpg)`
+   (`{{ site.baseurl }}` vaut `/robot-hand` : sans lui, le lien pointe vers la
+   racine du domaine et l'image s'affiche en 404. L'aperçu Markdown de VS Code ne
+   connaît pas cette variable : les images n'apparaissent pas dans l'aperçu local,
+   mais elles apparaissent sur le site publié).
 5. Dans le terminal VS Code :
 
    ```bash

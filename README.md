@@ -10,7 +10,7 @@ Blog de suivi des séances de travail, écrit en Markdown et publié avec GitHub
    (ex. `2026-12-09-seance-2-materiel.md`).
 2. Remplacer le titre, la date et remplir les sections.
 3. Déposer les photos dans `images/AAAA-MM-DD/` et les référencer dans l'article :
-   `![Légende](/images/2026-12-08/photo.jpg)`.
+   `![Légende]({{ site.baseurl }}/images/2026-12-08/photo.jpg)`.
 4. Enregistrer et publier :
 
 ```bash
