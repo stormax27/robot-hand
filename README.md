@@ -26,6 +26,7 @@ Le site est mis à jour en une minute environ. Pour prévisualiser sans publier,
 - `_posts/` : les articles, un fichier par séance.
 - `_templates/` : le modèle à copier pour chaque nouveau rapport.
 - `images/` : les photos et schémas, classés par date.
+- `stl/` : les fichiers imprimables, dont `index_finger_v01.stl`.
 - `_config.yml` : titre et thème du site.
 
 ## Publication

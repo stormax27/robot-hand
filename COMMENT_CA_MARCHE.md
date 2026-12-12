@@ -44,6 +44,7 @@ Dossier local  ──git add──▶  Zone de préparation
 | `_layouts/home.html` | Enveloppe de l'accueil : liste des articles | Non, sert d'enveloppe |
 | `_layouts/post.html` | Enveloppe d'un article : titre, date, tags | Non, sert d'enveloppe |
 | `images/` | Photos et schémas | Oui, servis tels quels |
+| `stl/` | Fichiers imprimables (`index_finger_v01.stl`) | Oui, servis tels quels |
 | `.github/workflows/deploy-pages.yml` | Recette de publication lancée à chaque `push` | Non |
 | `.gitignore` | Fichiers à ne jamais envoyer (`_site/`, caches…) | Non |
 | `README.md` | Mode d'emploi rapide | Non (exclu) |
