@@ -9,11 +9,12 @@ Cette page fixe le fil conducteur du projet **main robot**. Chaque phase se term
 
 ## Phase 1 — Le doigt pilote
 
-**Statut : en cours**
+**Statut : terminée**
 
 - **Objectif** : concevoir un premier doigt (l'index) et vérifier qu'il est mécaniquement fonctionnel.
 - **Actions** : modélisation, test de l'articulation autour du clou, choix de l'élastique de retour, impression et assemblage.
 - **Critère de sortie** : le doigt plie et revient de façon répétable, et le CAO est figé.
+- **Résultat** : la version 03 plie et revient de façon répétable (voir la [séance 5]({{ site.baseurl }}/2026/12/12/seance-5-v03-fonctionnelle.html)).
 
 ## Phase 2 — Le doigt commandable
 

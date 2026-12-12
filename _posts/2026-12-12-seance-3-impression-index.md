@@ -52,9 +52,9 @@ pliage/dépliage.
 
 ## 📷 Photos
 
-![Le doigt imprimé posé à plat, les clous servant d'axe aux articulations]({{ site.baseurl }}/images/2026-12-12/1000025002.jpeg)
+![Le doigt imprimé posé à plat, les clous servant d'axe aux articulations](<{{ site.baseurl }}/images/2026-12-12/v01_(1).jpeg>)
 
-![Vue de côté du doigt plié : les articulations autour des clous]({{ site.baseurl }}/images/2026-12-12/1000025003.jpeg)
+![Vue de côté du doigt plié : les articulations autour des clous](<{{ site.baseurl }}/images/2026-12-12/v01_(2).jpeg>)
 
 ## 📎 Fichiers et photos
 
