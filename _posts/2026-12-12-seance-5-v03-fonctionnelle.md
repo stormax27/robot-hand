@@ -3,7 +3,11 @@ layout: post
 title: "Séance 5 — La v03 de l'index fonctionne"
 date: 2026-12-12
 tags: [journal, robotique]
+highlight: true
 ---
+
+**Petite victoire :** après trois itérations, le doigt pilote fonctionne. La
+phase 1 est terminée.
 
 ## 🎯 Objectif
 
@@ -25,7 +29,8 @@ l'avance sur l'autre. Le doigt ne se replie plus vers l'arrière.
 
 ## ✅ Résultats
 
-Tout ce qui a été corrigé fonctionne :
+C'est la première étape franchie du projet : tout ce qui a été corrigé
+fonctionne.
 - les butées mécaniques empêchent le doigt de se replier vers l'arrière ;
 - les chanfreins depuis l'axe donnent une amplitude de pliage suffisante ;
 - les crochets écartés rendent le fil plus pratique et l'articulation proche de

@@ -10,7 +10,7 @@ layout: default
   {% for post in site.posts %}
   <li>
     <a href="{{ site.baseurl }}{{ post.url }}">
-      <span class="date">{{ post.date | date: "%d/%m/%Y" }}</span>
+      <span class="date{% if post.highlight %} date-victoire{% endif %}">{{ post.date | date: "%d/%m/%Y" }}</span>
       <span class="post-title">{{ post.title }}</span>
     </a>
   </li>
