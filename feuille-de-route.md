@@ -18,10 +18,10 @@ Cette page fixe le fil conducteur du projet **main robot**. Chaque phase se term
 
 ## Phase 2 — Le doigt commandable
 
-**Statut : à venir (servo attendu)**
+**Statut : en cours — modélisation et essais mécaniques**
 
 - **Objectif** : rendre le doigt pilotable par un servo.
-- **Actions** : choisir le servo d'après la force mesurée, attacher le câble au bout du doigt, régler le retour par élastique, faire les premiers cycles d'ouverture et de fermeture.
+- **Actions** : guider le câble à l'intérieur du doigt, ajouter l'articulation entre le doigt et la paume, prévoir une paume de test pour caler le servo ; installer le servo déjà disponible pour les premiers essais, attacher le câble au bout du doigt, régler le retour par élastique, faire les premiers cycles d'ouverture et de fermeture, puis choisir le servo définitif d'après la force mesurée (voir la [séance 6]({{ site.baseurl }}/2026/12/22/seance-6-preparation-phase-2.html)).
 - **Critère de sortie** : le doigt s'ouvre et se ferme sur commande, une vingtaine de cycles sans se dérégler.
 
 ## Phase 3 — Fiabilité et position

@@ -53,4 +53,4 @@ continuer les essais de pliage/dépliage pour vérifier que ça tient dans le te
 
 ## 📎 Fichiers et photos
 
-- `stl/index_finger_v03.stl` : la version qui fonctionne.
+- `stl/index_finger/index_finger_v03.stl` : la version qui fonctionne.

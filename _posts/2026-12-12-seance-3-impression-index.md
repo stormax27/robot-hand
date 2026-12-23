@@ -12,7 +12,7 @@ comporte comme prévu : c'est le critère de la phase 1 de la feuille de route.
 
 ## 🔧 Ce que j'ai fait
 
-J'ai imprimé le premier exemplaire de l'index depuis `stl/index_finger_v01.stl`
+J'ai imprimé le premier exemplaire de l'index depuis `stl/index_finger/index_finger_v01.stl`
 et je l'ai assemblé autour d'un clou qui sert d'axe aux articulations. Ce
 premier prototype permet déjà de repérer plusieurs points à corriger.
 
@@ -58,4 +58,4 @@ pliage/dépliage.
 
 ## 📎 Fichiers et photos
 
-- `stl/index_finger_v01.stl` : le fichier imprimé (version 01).
+- `stl/index_finger/index_finger_v01.stl` : le fichier imprimé (version 01).
